@@ -10,4 +10,5 @@
 - 0.2mm layer it is okay
 
 # Download Parts
-All parts are resistant and are meant to keep all component inside of the jail, you can find the parts on the /Hardware/3D_Printed_Parts
+All parts are resistant and are meant to keep all component inside of the jail, you can find the parts on the:
+** /Hardware/printables** folder
