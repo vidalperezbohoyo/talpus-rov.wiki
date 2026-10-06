@@ -7,3 +7,6 @@ A byte consists on 8 bits:  **0000 0000**
 # Controller ask, ROV responses
 ROV only send data to Controller when Controller wants, this is because link is half-duplex, so only one RS485 module is used for space and price optimizations.
 This is a timing representation that keeps the response synced:
+
+# Communications FAILSAFE
+In case that thether cable fails. Comms will be off. When ROV loses comms for more than 10 seconds it will automatically emerge to surface and leds will be bliking fast to be more detectable.
