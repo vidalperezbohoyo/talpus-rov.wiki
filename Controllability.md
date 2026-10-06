@@ -6,6 +6,13 @@ It has only **3 DOF**, and a bit restricted.
 
 It operates **like a Roomba** (differential drive) plus the third axis of up/down
 
+# Motor designation
+> Designation is ALWAYS done from the pilot view.  
+They are 4 motors:
+- Motor ID=1:
+- Motor ID=2:
+- Motor ID=3:
+- Motor ID=4:
 # User input
 The main user input is the PlayStation4 Controller (can be any bluethoot gamepad with a few software changes).  
 It is meant to **imitate a FPV drone's controls**.
