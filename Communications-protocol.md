@@ -1,4 +1,7 @@
-I used RS485 as **transport layer** to avoid losses and have strong link. But comms are driven by simple UART port. UART sends bytes as minimal unit. You can make complex messages combining multiple bytes, but for simplicity i use a stronger protocol that i designed.  
+I used RS485 as external protocol to avoid losses and have strong link.   
+Internally comms are driven by simple UART port. UART sends **bytes as minimal unit**. You can make complex messages combining multiple bytes, but for simplicity i use a stronger protocol that i designed.
+
+Controller MCU <-> UART  
 
 # Protocol
 A byte consists on 8 bits:  **0000 0000**  
