@@ -1,7 +1,7 @@
 # Filament
 - I used **normal PETG** because can resist water better than PLA and is easy to print.
 - Yellow, because of the Beatles and i can find it on dirty water.
-- PETG is flexible and ressistant to hits against walls
+- PETG is flexible and ressistant to hits against rocks
 - With **1Kg** should be enought.
 
 # Parameters
